@@ -249,8 +249,12 @@ article hr { border: 0; border-top: 1px solid var(--rule); margin: 2.4em 0; }
 .toc a:hover, .toc a.on { color: var(--accent); }
 
 @media (max-width: 1079px) {
-  .toc { order: -1; border: 1px solid var(--rule); border-radius: 4px; padding: 14px 18px; background: var(--paper); }
-  .toc-inner { position: static; max-height: 30vh; }
+  /* 窄屏：小节目录压成正文上方的一行链接，不占整块地方 */
+  .toc { order: -1; padding: 0 4px; }
+  .toc-inner { position: static; max-height: none; }
+  .toc h4 { display: none; }
+  .toc ul { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .toc li, .toc li.lv3 { margin: 0; padding-left: 0; font-size: 13px; }
 }
 
 /* ---------- 翻页 ---------- */
