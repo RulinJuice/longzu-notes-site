@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>叙事结构与语言风格：现有四章的诊断与改写规范 · 龙族 · 续作笔记</title>
+<meta name="description" content="叙事结构与语言风格：现有四章的诊断与改写规范">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="progress"></div>
+<div class="topbar">
+  <a class="brand" href="index.html">龙族 · 续作笔记</a>
+  <span class="spacer"></span>
+  <a href="index.html">目录</a>
+  <button id="size" type="button">字号</button>
+  <button id="theme" type="button">主题</button>
+</div>
+<div class="wrap">
+  <article>
+    <h1>叙事结构与语言风格：现有四章的诊断与改写规范</h1>
+    <p class="meta">00-叙事结构与语言风格.md · 约 6862 字</p>
+<p>这份文档回答三个问题：我们已经写出来的四章到底哪里不对；《龙族》原著（重点是《龙族Ⅲ：黑月之潮》）是怎么做的；改稿要按什么规矩改。</p>
+<p>诊断部分全部基于仓库里的四个正文文件实测，不是印象。规范部分来自原著调研，事实与推测分开标注。</p>
+<hr>
+<h2 id="sec2">1. 量化诊断：四章的对话密度</h2>
+<p>统计口径：按空行切段，以 <code>“</code> 开头的段落算”对白段“；整段只有引号内容（最多带一个”X说。“）算”裸对白“，即没有任何动作、神态、环境伴随的纯台词。</p>
+<table><thead><tr><th>章</th><th>字数</th><th>对白段占段落数</th><th>对白占字数</th><th>裸对白占对白段</th><th>最长连续对白</th><th>场景/感官叙述占字数</th></tr></thead><tbody><tr><td>楔子</td><td>12,416</td><td>29.0%</td><td>16.5%</td><td>73.1%</td><td>6 段</td><td>36.9%</td></tr><tr><td>第一章</td><td>15,801</td><td>72.8%</td><td>56.1%</td><td>65.9%</td><td>21 段</td><td>22.5%</td></tr><tr><td>第二章</td><td>14,489</td><td>66.5%</td><td>47.2%</td><td>79.8%</td><td>17 段</td><td>17.6%</td></tr><tr><td>第三章</td><td>16,405</td><td>64.9%</td><td>53.1%</td><td>78.4%</td><td>27 段</td><td>14.5%</td></tr></tbody></table>
+<p>四个结论：</p>
+<ol><li><strong>楔子是唯一一个写法健康的部分。</strong> 对白只占 16.5% 的字数，场景与感官叙述占 36.9%。后面三章是对白一路涨、描写一路掉：描写占比从 36.9% 掉到 14.5%，掉了一半多。细节描写不是没有，是被对白挤掉了。</li><li><strong>第二、三章将近八成对白是裸台词。</strong> 也就是一句台词单独成段，前面没有动作，后面没有反应，读者看不到说话的人在哪里、手在做什么、眼睛看哪里。人物变成发声器官，性格自然无从分辨。</li><li><strong>第三章有一段连续 27 段的对白。</strong> 从“职务那一栏写的是任务书上的目标”一路问到潜水钟，中途没有任何叙述插入。这是典型的信息问答，不是小说。</li><li><strong>“是。”一个词全书出现 74 次</strong>（第一章 9 次、第二章 27 次、第三章 38 次），“在。”21 次，“为什么。”14 次，“我不知道。”8 次。这些不是人物语言，是我自己偷懒的连接件。</li></ol>
+<h2 id="sec3">2. 重复对白清单</h2>
+<p>跨章完全重复或近乎重复的台词：</p>
+<table><thead><tr><th>重复内容</th><th>出现位置</th><th>性质</th></tr></thead><tbody><tr><td><code>“记得名字。”老人说，“名字比脸好记。脸会变，名字不会。”</code></td><td>楔子 L757 / 第一章 L977</td><td>整段照搬，只换了提问的人</td></tr><tr><td><code>“因为还有一个人没回来。”昂热说。</code></td><td>楔子 L763 / 第一章 L981</td><td>同上</td></tr><tr><td><code>“你送下去过多少人。”</code> → <code>“三十一个。”</code></td><td>楔子 L747-753（施耐德问）/ 第一章 L967-973（芬格尔问）</td><td>同一场问答演了两遍</td></tr><tr><td><code>“番茄味四袋，别买错了！”</code></td><td>楔子 L77 / 第一章 L725</td><td>同一句遗言</td></tr><tr><td><code>“……平稳、礼貌、像刚睡醒的接线员”</code></td><td>楔子 L419、L873 / 第一章 L287、L499</td><td>同一句形容用了四次</td></tr><tr><td><code>“学院时间三点四十。冰窖温度零下十八度……”</code></td><td>楔子 L879 / 第一章 L279</td><td>同一段播报</td></tr><tr><td><code>“……你能看出它高还是矮，看出它站着还是坐着”</code></td><td>楔子 L147 / 第一章 L879</td><td>同一段描写</td></tr><tr><td><code>“我不知道。”帕西说。</code></td><td>第一章 / 第二章 / 第三章</td><td>帕西的口头禅被当成性格</td></tr><tr><td><code>“你不知道，还是不能说。”</code></td><td>第一章 / 第二章 / 第三章</td><td>同上</td></tr><tr><td><code>“我拿到的就是这一份。”</code></td><td>第二章 / 第三章</td><td>同上</td></tr></tbody></table>
+<p>楔子和第一章共享 349 个 12 字片段。第一章把楔子的四五个场面从芬格尔的角度又演了一遍——同一批台词、同一批描写。</p>
+<p><strong>回声和重复是两件事。</strong> 回声是一个母题换一种形态再出现一次（家训 ↔ 落款、族徽 ↔ 印、母亲“风是有形状的” ↔ 信里“海是有形状的”），读者能感到是设计。重复是把同一段话原样再念一遍，读者只会觉得作者忘了自己写过。前面那批重复属于后者。</p>
+<h2 id="sec4">3. 人物声音诊断</h2>
+<table><thead><tr><th>说话人</th><th>抽样台词</th><th>平均句长</th></tr></thead><tbody><tr><td>恺撒（第二章）</td><td>我知道是家族的信。／资格。／我是 A 级。／十四。／我不需要人为我而生。／你回去告诉那些老东西，</td><td>7.1 字</td></tr><tr><td>恺撒（第三章）</td><td>十四。／海。／有。／那我去看。／家族用刀刮的。／我听见了。</td><td>8.3 字</td></tr><tr><td>芬格尔（第一章）</td><td>守到有人给我送薯片。／我押站着。／我没钱。／跳过。／记不清了。／他们以为我在睡觉。</td><td>7.1 字</td></tr></tbody></table>
+<p>两个人平均句长一样，都是短促、陈述、不带情绪的断句。恺撒应该是什么样子——自负、讲究仪态、习惯用反问和命令、带着意大利式的手势和拉丁文口癖；芬格尔应该是什么样子——自嘲、贫嘴、用流行文化和玩笑挡话、话多而且容易跑题。这两个人的语言在现有四章里完全可以互换。</p>
+<p>说话标签统计同样说明问题：全书“帕西说”133 次、“诺玛说”101 次、“芬格尔说”78 次、“恺撒说”60 次、“昂热说”51 次。全是“X说”，几乎不用“X把笔放下说”“X没有抬头”“X笑了一下”这类带动作的引导。</p>
+<h3 id="sec5">3.1 戏份分布：诺诺被挤掉了</h3>
+<p>全书四章的说话标签统计：</p>
+<table><thead><tr><th>说话人</th><th>说话次数</th><th>被提及次数</th></tr></thead><tbody><tr><td>帕西</td><td>130</td><td>203</td></tr><tr><td>诺玛</td><td>98</td><td>145</td></tr><tr><td>芬格尔</td><td>74</td><td>181</td></tr><tr><td>恺撒</td><td>59</td><td>297</td></tr><tr><td>昂热</td><td>49</td><td>80</td></tr><tr><td>施耐德</td><td>30</td><td>141</td></tr><tr><td>诺诺</td><td><strong>17</strong></td><td>76</td></tr></tbody></table>
+<p>诺诺是恺撒的未婚妻、是这本书里代价最重的人（她要读真名、要丢掉所有人、最后要死），四章里只说了 17 句话。帕西说了 130 句。恺撒和诺诺的相处几乎全部是“你今天早上下去过没有”这一类冷问答，没有一个共同经历的场景、没有一次身体接触、没有一个属于两个人的旧习惯。这不是“冷”，是<strong>没写</strong>。</p>
+<p>另外，路明非在四章里只被提到 2 次，路鸣泽 0 次。第 5 章才是他的戏，但读者现在读到的四章里，主角缺席。</p>
+<h2 id="sec6">4. 结构诊断：四章都是“单视角 + 顺时间 + 一次一个场景”</h2>
+<table><thead><tr><th>章</th><th>视角</th><th>场景断点（<code>---</code>）</th><th>时间跨度</th><th>回忆/插叙的处理</th></tr></thead><tbody><tr><td>楔子</td><td>施耐德</td><td>14</td><td>十一年前 → 现在</td><td>真正的场景切换，时间跳跃靠断点完成</td></tr><tr><td>第一章</td><td>芬格尔</td><td>0</td><td>十九个小时 + 昂热来访</td><td>零断点；“十一年前”出现 16 次，但全部是台词里的追述，没有一个回忆场景</td></tr><tr><td>第二章</td><td>恺撒</td><td>22</td><td>十二月七日一天</td><td>断点只用来换房间，不换时间线</td></tr><tr><td>第三章</td><td>恺撒</td><td>13</td><td>十二月七日 → 九日凌晨</td><td>同上</td></tr></tbody></table>
+<p>四个问题：</p>
+<ol><li><strong>没有并行线。</strong> 每一章只有一个视角在走，读者不知道同一时刻别处发生了什么。冰窖里芬格尔在数起伏、客厅里恺撒在翻账本、特藏室里诺诺在侧写、图书馆顶层昂热在做什么——这些本可以交错，现在互不相干。</li><li><strong>回忆不落地。</strong> 楔子里“十一年前”是真正的场景，第一章之后全部退化成“台词里提一句”。十一年前那场下潜是全书最重要的事件，却没有任何一个完整的回忆场面。</li><li><strong>场景切换只换地点，不换时间。</strong> 断点几乎都用在“从客厅走到图书馆”上，没有一次用在时间跳跃上。</li><li><strong>章节之间是接力，不是交织。</strong> 楔子 → 第一章 → 第二章 → 第三章首尾相接，没有一章是“同时发生、另一条线”，也没有一章在别人视角里重演同一段时间。</li></ol>
+<h2 id="sec7">5. 《龙族Ⅲ：黑月之潮》是怎么做的</h2>
+<p>调研对象是修订版上/中/下三册。<strong>【事实】</strong>指能在原著文本或目录里核验的，<strong>【归纳】</strong>指读者、评论者或论文的总结。</p>
+<h3 id="sec8">5.1 结构：不是一条线，是好几条线同时跑</h3>
+<ul><li><strong>【事实】前传与正传分层。</strong> 上册内部就分成《前传·冰海王座》和《正传·黑月之潮》两层，前传是另一个时代（1991 年深秋，西伯利亚北部无名港），楔子只有 845 字，正传第一章 4767 字。<strong>我们的格陵兰线本来就是这个结构</strong>——楔子写十一年前，正文写现在，方向是对的。</li><li><strong>【事实】多视角并行，而且敢整章换掉主角。</strong> 中册第 1 章全程没有三大主角，视角是苏恩曦和管家木村浩；下册第 1 章的视角在座头鲸、恺撒、楚子航之间游移。</li><li><strong>【事实】场景切换是硬切。</strong> 换段，句首直接给地点名词（“横须贺海军基地，值班室里乱成了一团。”），不用小标题、不用空行、不用“与此同时”。</li><li><strong>【事实】插叙是整章的，不是台词里提一句。</strong> 上册第 19 章《格陵兰阴影》17548 字、下册第 4 章《黑天鹅港的亡灵》17550 字、下册第 11 章《来自北极的故人》13532 字，都是整章插进主线的前传时间线。另有<strong>事后补叙</strong>：先让角色经历一段空白，再整段补齐上一夜发生了什么。</li><li><strong>【事实】跨册呼应。</strong> 下册第 18 章标题《风与潮之夜Ⅱ》直接回指中册第 1 章。</li><li><strong>【归纳】</strong> 有论文把《龙族》的结构概括为“任务驱动型叙事 + 副本式单元 + 日常缓冲”，并批评后期“支线吞噬主线、填坑—挖坑循环”。我们只有 16 个单元、只填旧坑不挖新坑，这条风险要主动避开：<strong>每条并行线都必须在冰海主线上有落点。</strong></li></ul>
+<h3 id="sec9">5.2 语言：描写偏“物”，幽默来自叙述者和配角</h3>
+<ul><li><strong>【事实】冷硬短句开场 + 时间地点戳。</strong> 典型开头是两行：一句景物，一句“今夜的相模湾上，风平浪静。”</li><li><strong>【事实】“设定小传块”。</strong> 江南习惯用 500 字左右讲一件器物或一栋建筑的来历（年代、易主、买卖），再拉回当下。这是他最稳定的节奏器。</li><li><strong>【事实】比喻只有四类</strong>：器物/兵器化、人格化、日常物缩小化、流行文化指涉。</li><li><strong>【事实】感官细节偏物不偏人。</strong> 写火光倒映在水里碎成千万片，写青瓷酒盏滑动，用“茶都没洒”写极度的镇定——<strong>用物件的稳定写人的稳定</strong>。</li><li><strong>【事实】品牌与型号当刻画工具。</strong> 写人物出场用三到五个具体品牌或型号代替形容词。</li><li><strong>【事实】叙述者介入吐槽</strong>，并且<strong>把幽默配额让给配角</strong>：配角的内心吐槽（“座头鲸心说鬼才信”）反复出现，给紧张场面配喜剧副歌。豆瓣书评指出第三部路明非的吐槽次数明显减少。</li><li><strong>【事实】短句收束与长句铺陈交替</strong>；<strong>引用古典或宗教文本</strong>（楔子引《启示录》）；<strong>文末加作者注</strong>解释外文和典故。</li></ul>
+<h3 id="sec10">5.3 对白：不是密集型，而且几乎不裸奔</h3>
+<ul><li><strong>【事实】中册第 1 章约 2.8 万字，叙述与描写占三分之二以上</strong>，对白是嵌在长段叙述里的。</li><li><strong>【事实】对白承担四类任务</strong>：推进动作（整场阻击战由几句指令驱动）、暴露性格、埋钩子、非语言对白（绘梨衣的小本子）。</li><li><strong>【归纳，有原文支撑】避免“一问一答”的六个机制</strong>：</li></ul>
+<p>1. 对白后立刻接动作或感知；2. 对白被内心吐槽打断；3. 对白被叙述者解说打断；4. 答非所问制造错位；5. 一句话同时完成性格和动作；6. 用静默当对白。</p>
+<h3 id="sec11">5.4 章节编排</h3>
+<ul><li><strong>【事实】单章字数跨度极大</strong>：上册从 845 字到 32753 字，下册从 8293 字到 57082 字，中位数落在 1.3–2 万字。我们现在每章 1.2–1.6 万字，<strong>在正常区间内，不用改</strong>。</li><li><strong>【事实】章末常用笑点或具体的小东西收尾</strong>（被挤成饼的脸），不用抽象的“不祥预感”。</li><li><strong>【事实】修订版标题中英对照，上册章内用“幕”。</strong></li></ul>
+<h2 id="sec12">6. 改写规范（12 条，直接用于改稿）</h2>
+<ol><li><strong>对白轮次上限</strong>：连续对白不超过 3 轮（一问一答算 1 轮），第 4 轮前必须插入一段不少于 30 字的叙述——动作、感知、心理、环境任选其一。</li><li><strong>每句对白都要带“尾巴”</strong>：对白之后至少 15 字写谁做了什么、看见什么、心里怎么想。目标是把裸对白占比从 78% 压到 40% 以下。</li><li><strong>对白占字数压到 30% 以内</strong>（楔子 16.5% 是健康值，第一章 56.1% 必须砍）。</li><li><strong>每场戏配一个“合唱队员”</strong>：指定一个非主角视角的角色（管家、值班员、秘书、船上的人），允许他在对白之间插入内心吐槽或错位反应。恺撒和诺诺的戏，合唱队员可以是芬格尔或零。</li><li><strong>每章至少两次硬切</strong>：换段、句首直接给地点名词，不用小标题、不用空行。硬切既换地点也换时间——<strong>同一时间段至少两条线交错推进</strong>。</li><li><strong>每章至少一个“设定小传块”</strong>：200–600 字讲一件器物、建筑或机构的来历，再拉回当下。我们现成的材料很多：冰窖的制冷机组、潜水钟、奥古斯都号、族徽的母狼铜像、特藏室的除湿机。</li><li><strong>回忆必须落地成场景</strong>：十一年前那场下潜、母亲交出听觉的那一天、昂热借走地契的那个冬天，都要写成完整场面，不再塞进台词。允许整章插叙。</li><li><strong>比喻只用四类</strong>（器物兵器化、人格化、日常物缩小化、流行文化），每千字不超过 3 个，且必须服务于人物。</li><li><strong>用专有名词和型号刻画人物</strong>：写装备、写船、写器材时给具体型号和编号，替代形容词。</li><li><strong>幽默配额交给配角</strong>：主角每章吐槽不超过 2 次。恺撒的幽默是自负式的，芬格尔的幽默是自嘲式的，必须一眼能分开。</li><li><strong>章末用具体的小东西收尾</strong>：一件器物、一个动作、一个笑点。不用抽象悬念。</li><li><strong>加作者注</strong>：每章可留 1–3 条文末注释，解释拉丁文、典故或术语。</li></ol>
+<h2 id="sec13">7. 来源</h2>
+<ul><li><a href="https://www.rongshuxia.com/bookquery/qbpeururvxxa" target="_blank" rel="noopener">《龙族Ⅲ：黑月之潮·上（修订版）》目录与各章字数（榕树下）</a></li><li><a href="https://mbook.novel.qq.com/bqq/lwurskwzmi" target="_blank" rel="noopener">《龙族Ⅲ：黑月之潮·中（修订版）》第 1 章《风与潮之夜》（QQ 阅读）</a></li><li><a href="https://book.read.qq.com/bqq/qbkgqbhvhvxa" target="_blank" rel="noopener">《龙族Ⅲ：黑月之潮（下）》第 1 章《源家次子》（QQ 阅读）</a></li><li><a href="https://weread.qq.com/web/reader/6a3328805e3dd46a39764e6" target="_blank" rel="noopener">《龙族Ⅲ：黑月之潮（下）》目录与各章字数（微信读书）</a></li><li><a href="https://m.ihome.qq.com/read/1044964250/36" target="_blank" rel="noopener">《龙族（1-3 合集）（修订版）》前传·冰海王座：楔子（QQ 阅读）</a></li><li><a href="https://www.kanunu8.com/book3/7751/" target="_blank" rel="noopener">《龙族 3·黑月之潮（上）》前传/正传章节目录（卡努努 8）</a></li><li><a href="https://m.99csw.com/book/5015/index.html" target="_blank" rel="noopener">《龙族 3·黑月之潮（下）》章节目录（99csw）</a></li><li><a href="https://baike.baidu.com/item/%E9%BE%99%E6%97%8F%E2%85%A2%EF%BC%9A%E9%BB%91%E6%9C%88%E4%B9%8B%E6%BD%AE%EF%BC%88%E4%B8%AD%EF%BC%89/24314149" target="_blank" rel="noopener">《龙族Ⅲ：黑月之潮（中）》连载版目录（百度百科）</a></li><li><a href="https://www.chinawriter.com.cn/n1/2025/1030/c404027-40592897.html" target="_blank" rel="noopener">王昕玥：论《龙族》的叙事失控与世界观危机（中国作家网，2025）</a></li><li><a href="https://book.douban.com/review/9306071/" target="_blank" rel="noopener">那个叫上杉绘梨衣的女孩（豆瓣书评，含原文摘录）</a></li><li><a href="https://book.douban.com/review/6570113/" target="_blank" rel="noopener">路明非的吐槽量终于减少了（豆瓣书评）</a></li><li><a href="https://book.douban.com/review/17483450/" target="_blank" rel="noopener">有点跌宕起伏了（豆瓣书评，含中册叙事线梳理）</a></li><li><a href="https://cj.sina.com.cn/articles/view/1653603955/628ffe730200189bw" target="_blank" rel="noopener">《龙族 3：黑月之潮》新版重装归来（新浪财经，含江南修订自述）</a></li><li><a href="https://zhuanlan.zhihu.com/p/444475696" target="_blank" rel="noopener">龙族三修订版新旧版本对比（知乎专栏）</a></li><li><a href="https://bbs.nga.cn/read.php?tid=37031899" target="_blank" rel="noopener">江南的龙族节奏分析（NGA）</a></li><li><a href="https://bbs.nga.cn/read.php?tid=34474060" target="_blank" rel="noopener">江南的文风到底有什么特点（NGA）</a></li><li><a href="https://bbs.nga.cn/read.php?tid=42826711" target="_blank" rel="noopener">连载版和实体版的不同（NGA）</a></li></ul>
+<p>未查到可靠来源的部分：中册修订版的章节数与总字数只有平台目录页数据，没找到出版社官方目录交叉验证；“江南每章固定写多少字”没有第一手访谈，只有读者推测。</p>
+<h2 id="sec14">8. 结论：改稿要解决的五件事</h2>
+<ol><li><strong>对白密度</strong>：对白字数占比要压到 30% 以内（楔子现在是 16.5%，第一章 56.1%），连续对白不超过 4–5 段就必须插入叙述。</li><li><strong>裸对白</strong>：裸对白占比从 78% 压到 40% 以内——每句台词至少有一处伴随动作、视线、身体反应或环境变化。</li><li><strong>重复</strong>：跨章照搬的台词和描写全部重写；保留的回声只留一个变形后的短句，不留整段。</li><li><strong>人物声音</strong>：先建立人物性格档案（见 <code>00-人物性格档案.md</code>），再按各人的说话方式重写台词。恺撒和芬格尔必须一眼能分开。</li><li><strong>结构</strong>：把单线接力改成多线交织——同一时间段至少两条线交错推进；回忆用真正的场景落地，不再塞进台词；断点既换地点也换时间。</li></ol>
+<div class="pager"><a class="prev" href="p00a.html"><span class="dir">← 上一页</span>人物性格档案（写稿用）</a><a class="next" href="p01.html"><span class="dir">下一页 →</span>《龙族》前四本讲了一个什么故事</a></div>
+  </article>
+  <nav class="toc"><div class="toc-inner"><h4>本页</h4><ul><li class="lv2"><a href="#sec2">1. 量化诊断：四章的对话密度</a></li><li class="lv2"><a href="#sec3">2. 重复对白清单</a></li><li class="lv2"><a href="#sec4">3. 人物声音诊断</a></li><li class="lv3"><a href="#sec5">3.1 戏份分布：诺诺被挤掉了</a></li><li class="lv2"><a href="#sec6">4. 结构诊断：四章都是"单视角 + 顺时间 + 一次一个场景"</a></li><li class="lv2"><a href="#sec7">5. 《龙族Ⅲ：黑月之潮》是怎么做的</a></li><li class="lv3"><a href="#sec8">5.1 结构：不是一条线，是好几条线同时跑</a></li><li class="lv3"><a href="#sec9">5.2 语言：描写偏"物"，幽默来自叙述者和配角</a></li><li class="lv3"><a href="#sec10">5.3 对白：不是密集型，而且几乎不裸奔</a></li><li class="lv3"><a href="#sec11">5.4 章节编排</a></li><li class="lv2"><a href="#sec12">6. 改写规范（12 条，直接用于改稿）</a></li><li class="lv2"><a href="#sec13">7. 来源</a></li><li class="lv2"><a href="#sec14">8. 结论：改稿要解决的五件事</a></li></ul></div></nav>
+</div>
+<footer class="site">龙族 · 续作笔记 · 由 docs/build.py 生成</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
