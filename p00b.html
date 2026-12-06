@@ -19,7 +19,7 @@
 <div class="wrap">
   <article>
     <h1>叙事结构与语言风格：现有四章的诊断与改写规范</h1>
-    <p class="meta">00-叙事结构与语言风格.md · 约 9984 字</p>
+    <p class="meta">00-叙事结构与语言风格.md · 约 1.06 万字</p>
 <p>这份文档回答三个问题：我们已经写出来的四章到底哪里不对；《龙族》原著（重点是《龙族Ⅲ：黑月之潮》）是怎么做的；改稿要按什么规矩改。</p>
 <p>诊断部分全部基于仓库里的四个正文文件实测，不是印象。规范部分来自原著调研，事实与推测分开标注。</p>
 <hr>
@@ -97,9 +97,15 @@
 <p>改稿前楔子×第一章共享 349 个 12 字片段、第二章×第三章有一段 44 字的整段照搬，现在都是 0。</p>
 <h3 id="sec23">9.5 这次改稿实际做了什么</h3>
 <ol><li><strong>把“密度”和“句长”拆成两个轴。</strong> 原 12 条规范只管密度，短句是我为了压密度顺手压出来的，方向错了。新增第 13、14 条专门管句长。</li><li><strong>删掉“每句对白后 ≥15 字尾巴”这条。</strong> 它把每句话都变成“7 字台词 + 10.6 字尾巴”的固定格式。现在只有 ≤15 字的短句需要尾巴，≥40 字的长台词不补。</li><li><strong>长句靠加信息加长，不靠注水。</strong> 恺撒、昂热、芬格尔的加长都是把话说完整、把推理中间步骤说出来、把歪理从前提讲到结论。</li><li><strong>加叙述而不是删对白。</strong> 句长变长必然抬高对白占比，第一、二、三章的对白占比一度到 45%。压回 40% 的办法是补场景与细节叙述（第二章 68 段 3,583 字、第三章约 56 段、第一章 61 段 3,249 字），不是删台词。</li><li><strong>修掉的硬矛盾</strong>：施耐德不能离椅（第二章一句错位的台词）、诺玛“刚答完又说没回答”（第三章）、同一句台词连出两遍（第三章两处）、第一章与第四章的冰窖设定冲突四处（K 编号越界、K-07 柜门材质、骸骨形态、值班记录表表头）。</li></ol>
+<hr>
+<h2 id="sec24">10. 词汇归属：「家族」只能由加图索的人说（新增第 15 条）</h2>
+<p><strong>规范 15｜裸词「家族」是自称，只有姓加图索的人才有资格用。</strong></p>
+<ul><li><strong>允许</strong>：恺撒、帕西、庞贝（三人各自的语气不同，见 <code>00-人物性格档案.md</code> §0）。</li><li><strong>禁止</strong>：芬格尔、诺诺、路明非、施耐德、昂热、楚子航、零、全部船员与档案员。泛指改「加图索」或「他们」；带机构色彩改「校董会」。</li><li><strong>叙述段同规则</strong>：只有进到恺撒/帕西视角的段落允许出现裸词「家族」，其他视角一律用「加图索」。</li><li><strong>三种例外</strong>：① 全称「加图索家族」；② 复合名词（家族史、家族内部序列、家族信件、家族留存版）；③ 加图索自己发出的文件原文（任务书、庞贝的便签），引文照录不改。</li></ul>
+<p><strong>理由。</strong> 芬格尔不是加图索的人，他嘴里冒出「家族」等于替对方说话，读起来像作者串了视角。这条是<strong>人物归属问题</strong>，不是修辞偏好。</p>
+<p><strong>执行记录（2026-12-06）。</strong> 用 <code>docs/fix_family_word.py</code> 按行定位改了五章共 44 处：楔子 7、第一章 8、第二章 15、第三章 7、第四章 7。改完复核：非恺撒视角章节的叙述违规 <strong>0 段</strong>；余下 12 处对白全部逐条确认是恺撒/帕西/庞贝说的；<code>diag_structure.py</code> 合计违反项 <strong>0</strong>；<code>diag_dialogue.py</code> 九个人物的句长均值全部仍在目标区间内。</p>
 <div class="pager"><a class="prev" href="p00a.html"><span class="dir">← 上一页</span>人物性格档案（写稿用）</a><a class="next" href="p01.html"><span class="dir">下一页 →</span>《龙族》前四本讲了一个什么故事</a></div>
   </article>
-  <nav class="toc"><div class="toc-inner"><h4>本页</h4><ul><li class="lv2"><a href="#sec2">1. 量化诊断（改稿前基线）</a></li><li class="lv2"><a href="#sec3">2. 重复对白清单（改稿前）</a></li><li class="lv2"><a href="#sec4">3. 人物声音诊断（改稿前）</a></li><li class="lv3"><a href="#sec5">3.1 戏份分布：诺诺被挤掉了</a></li><li class="lv2"><a href="#sec6">4. 结构诊断：四章都是"单视角 + 顺时间 + 一次一个场景"</a></li><li class="lv2"><a href="#sec7">5. 《龙族Ⅲ：黑月之潮》是怎么做的</a></li><li class="lv3"><a href="#sec8">5.1 结构：不是一条线，是好几条线同时跑</a></li><li class="lv3"><a href="#sec9">5.2 语言：描写偏"物"，幽默来自叙述者和配角</a></li><li class="lv3"><a href="#sec10">5.3 对白：不是密集型，而且几乎不裸奔</a></li><li class="lv3"><a href="#sec11">5.4 章节编排</a></li><li class="lv2"><a href="#sec12">6. 改写规范（14 条，直接用于改稿）</a></li><li class="lv3"><a href="#sec13">一、结构与密度（第 1–12 条）</a></li><li class="lv3"><a href="#sec14">二、句长（新增，第 13–14 条）</a></li><li class="lv3"><a href="#sec15">三、为什么第 2、3、10 条要改</a></li><li class="lv2"><a href="#sec16">7. 来源</a></li><li class="lv2"><a href="#sec17">8. 结论：改稿要解决的五件事</a></li><li class="lv2"><a href="#sec18">9. 改稿后实测（2026-12-06，五章全部按 14 条规范重写台词后）</a></li><li class="lv3"><a href="#sec19">9.1 结构与密度</a></li><li class="lv3"><a href="#sec20">9.2 规范 14 两条硬底线（判定在全书级）</a></li><li class="lv3"><a href="#sec21">9.3 分人物句长（全部达标）</a></li><li class="lv3"><a href="#sec22">9.4 跨章重复</a></li><li class="lv3"><a href="#sec23">9.5 这次改稿实际做了什么</a></li></ul></div></nav>
+  <nav class="toc"><div class="toc-inner"><h4>本页</h4><ul><li class="lv2"><a href="#sec2">1. 量化诊断（改稿前基线）</a></li><li class="lv2"><a href="#sec3">2. 重复对白清单（改稿前）</a></li><li class="lv2"><a href="#sec4">3. 人物声音诊断（改稿前）</a></li><li class="lv3"><a href="#sec5">3.1 戏份分布：诺诺被挤掉了</a></li><li class="lv2"><a href="#sec6">4. 结构诊断：四章都是"单视角 + 顺时间 + 一次一个场景"</a></li><li class="lv2"><a href="#sec7">5. 《龙族Ⅲ：黑月之潮》是怎么做的</a></li><li class="lv3"><a href="#sec8">5.1 结构：不是一条线，是好几条线同时跑</a></li><li class="lv3"><a href="#sec9">5.2 语言：描写偏"物"，幽默来自叙述者和配角</a></li><li class="lv3"><a href="#sec10">5.3 对白：不是密集型，而且几乎不裸奔</a></li><li class="lv3"><a href="#sec11">5.4 章节编排</a></li><li class="lv2"><a href="#sec12">6. 改写规范（14 条，直接用于改稿）</a></li><li class="lv3"><a href="#sec13">一、结构与密度（第 1–12 条）</a></li><li class="lv3"><a href="#sec14">二、句长（新增，第 13–14 条）</a></li><li class="lv3"><a href="#sec15">三、为什么第 2、3、10 条要改</a></li><li class="lv2"><a href="#sec16">7. 来源</a></li><li class="lv2"><a href="#sec17">8. 结论：改稿要解决的五件事</a></li><li class="lv2"><a href="#sec18">9. 改稿后实测（2026-12-06，五章全部按 14 条规范重写台词后）</a></li><li class="lv3"><a href="#sec19">9.1 结构与密度</a></li><li class="lv3"><a href="#sec20">9.2 规范 14 两条硬底线（判定在全书级）</a></li><li class="lv3"><a href="#sec21">9.3 分人物句长（全部达标）</a></li><li class="lv3"><a href="#sec22">9.4 跨章重复</a></li><li class="lv3"><a href="#sec23">9.5 这次改稿实际做了什么</a></li><li class="lv2"><a href="#sec24">10. 词汇归属：「家族」只能由加图索的人说（新增第 15 条）</a></li></ul></div></nav>
 </div>
 <footer class="site">龙族 · 续作笔记 · 由 docs/build.py 生成</footer>
 <script src="assets/site.js"></script>
